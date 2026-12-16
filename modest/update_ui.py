@@ -36,7 +36,7 @@ def busy():
                  or material_tag._dialogs or image_texture_batch._dialogs)
             or bpy.app.is_job_running('RENDER')
             or any(not is_passive(op) for window in bpy.context.window_manager.windows
-                   for op in window.modal_operators))
+                   for op in window.modal_operators if op is not None))
 
 
 def redraw():

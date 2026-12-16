@@ -5,7 +5,7 @@
     {
       "schema_version": "1.0.0",
       "id": "modest",
-      "version": "0.8.2",
+      "version": "0.8.3",
       "name": "Modest",
       "tagline": "Modular modeling and animation workflow tools",
       "maintainer": "Christian",
@@ -15,9 +15,9 @@
         "SPDX:GPL-3.0-only"
       ],
       "website": "https://github.com/Cliff-CTX/Modest-beta",
-      "archive_url": "https://github.com/Cliff-CTX/Modest-beta/releases/download/v0.8.2/modest-0.8.2.zip",
-      "archive_size": 60456,
-      "archive_hash": "sha256:23976cd42501dff3a15e759bc6c7bedde460b9eda00ee4a61d62576be20f377e"
+      "archive_url": "https://github.com/Cliff-CTX/Modest-beta/releases/download/v0.8.3/modest-0.8.3.zip",
+      "archive_size": 60463,
+      "archive_hash": "sha256:bfa56193a6e1bff0dd7cf5b6c6b72038e8ebab361367fafae8efa2246c18e2b8"
     }
   ]
 }
