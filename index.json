@@ -1,23 +1,23 @@
 {
   "version": "v1",
   "blocklist": [],
-  "assetlib_auth_method": "PER_LIBRARY",
   "data": [
     {
       "schema_version": "1.0.0",
       "id": "modest",
+      "version": "0.8.2",
       "name": "Modest",
       "tagline": "Modular modeling and animation workflow tools",
-      "version": "0.8.0",
-      "type": "add-on",
       "maintainer": "Christian",
-      "license": [
-        "LicenseRef-Modest-Beta"
-      ],
+      "type": "add-on",
       "blender_version_min": "5.2.3",
-      "archive_url": "./Modest-0.8.0-extension-beta.zip",
-      "archive_size": 89177,
-      "archive_hash": "sha256:fd619666c48da1c591bf5ccf9ce5cb889c444dba521e3b5d0848324a4e41fe72"
+      "license": [
+        "SPDX:GPL-3.0-only"
+      ],
+      "website": "https://github.com/Cliff-CTX/Modest-beta",
+      "archive_url": "https://github.com/Cliff-CTX/Modest-beta/releases/download/v0.8.2/modest-0.8.2.zip",
+      "archive_size": 60456,
+      "archive_hash": "sha256:23976cd42501dff3a15e759bc6c7bedde460b9eda00ee4a61d62576be20f377e"
     }
   ]
 }

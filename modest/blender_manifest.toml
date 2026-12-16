@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "modest"
+version = "0.8.2"
+name = "Modest"
+tagline = "Modular modeling and animation workflow tools"
+maintainer = "Christian"
+type = "add-on"
+blender_version_min = "5.2.3"
+license = ["SPDX:GPL-3.0-only"]
+
+website = "https://github.com/Cliff-CTX/Modest-beta"
+
+[permissions]
+network = "Check and download Modest releases from GitHub"
+files = "Cache verified extension updates"
